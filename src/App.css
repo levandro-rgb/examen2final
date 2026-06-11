@@ -1,0 +1,38 @@
+*{
+    padding: 20px;
+    margin: 2px;
+}
+body{
+    background-color: rgb(60, 102, 60);
+}
+.padre{
+    background-color: rgb(201, 231, 154);
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-areas: "head head head"
+                         "conte1 conte2 conte3"
+                         "footer footer footer";
+}
+.head{
+    grid-area: head;
+    border :solid 2px;
+    text-align: center;
+ }
+.conte1{
+    grid-area: conte1;
+    border: solid 2px;
+}
+.conte2{
+    grid-area: conte2;
+    border: solid 2px;
+}
+.conte3{
+    grid-area: conte3;
+    border: solid 2px;
+}
+.footer{
+    grid-area: footer;
+    text-align: center;
+    border: solid 2px;
+}
